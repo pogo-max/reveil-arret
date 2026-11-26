@@ -1,0 +1,26 @@
+name: reveil_arret
+description: "Réveil Arrêt — une alarme qui sonne quand tu approches de ta destination."
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: ">=3.4.0 <4.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  flutter_map: ^7.0.2            # carte OpenStreetMap (gratuite, sans clé API)
+  latlong2: ^0.9.1               # coordonnées GPS
+  geolocator: ^13.0.1            # position GPS, aussi en arrière-plan
+  flutter_local_notifications: ^17.2.4   # notification d'alarme qui sonne
+  shared_preferences: ^2.3.2     # lieux enregistrés
+  http: ^1.2.2                   # recherche d'adresse
+  google_fonts: ^6.2.1           # police Nunito (design Canva)
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^4.0.0
+
+flutter:
+  uses-material-design: true
